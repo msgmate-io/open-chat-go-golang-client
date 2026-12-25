@@ -4,8 +4,8 @@ import (
 	_ "embed"
 	"strings"
 
-	"github.com/msgmate-io/go-client-integration/cliintegration"
-	"github.com/msgmate-io/go-integration-interface/integrationinterface"
+	"git.msgmate.io/open-chat/open-chat-go-golang-client/cliintegration"
+	"git.msgmate.io/open-chat/open-chat-go-integration-interface/integrationinterface"
 )
 
 //go:embed README.md

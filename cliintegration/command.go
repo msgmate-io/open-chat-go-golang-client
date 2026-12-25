@@ -20,7 +20,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/msgmate-io/go-client-integration/goclient"
+	"git.msgmate.io/open-chat/open-chat-go-golang-client/goclient"
 	"github.com/urfave/cli/v3"
 	"golang.org/x/crypto/bcrypt"
 	"golang.org/x/term"
