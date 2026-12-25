@@ -1,9 +1,9 @@
-module github.com/msgmate-io/go-client-integration
+module git.msgmate.io/open-chat/open-chat-go-golang-client
 
 go 1.25.10
 
 require (
-	github.com/msgmate-io/go-integration-interface v0.0.0
+	git.msgmate.io/open-chat/open-chat-go-integration-interface v0.0.0
 	github.com/oapi-codegen/runtime v1.6.0
 	github.com/urfave/cli/v3 v3.10.1
 	golang.org/x/crypto v0.46.0
@@ -20,4 +20,4 @@ require (
 	gorm.io/gorm v1.25.12 // indirect
 )
 
-replace github.com/msgmate-io/go-integration-interface => ../../go_integration_interface
+replace git.msgmate.io/open-chat/open-chat-go-integration-interface => ../../go_integration_interface

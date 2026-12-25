@@ -13,7 +13,7 @@ import (
 	"strconv"
 	"strings"
 
-	generatedapi "github.com/msgmate-io/go-client-integration/generated_api"
+	generatedapi "git.msgmate.io/open-chat/open-chat-go-golang-client/generated_api"
 )
 
 type SendMessage struct {
